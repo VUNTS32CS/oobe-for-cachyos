@@ -1,10 +1,5 @@
 # OOBE for CachyOS
 
-> [!WARNING]
-> **fully personal system script — "Not For Public Use"**
->
-> **do not run on your machine.** *All Rights Reserved*. this script is tailored specifically for my own hardware and CachyOS setup.
-
 ## about the script
 this is a personal Out-Of-Box-Experience (OOBE) sorta' thing coded by both Devin Desktop *(~%10)* and Antigravity *(~%90)* specifically for my own CachyOS laptop and desktop setups. yes it **is** *vibe coded*.
 ### what it uses
